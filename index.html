@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài tập 26 - Game kiểm tra tốc độ (3 Levels)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="page-wrapper">
+        <header class="top-header">
+            <h1>GAME KIỂM TRA TỐC ĐỘ (NÂNG CẤP 3 LEVELS)</h1>
+            <nav class="menu-bar">
+                <a href="trangchu.html">Trang chủ</a>
+                <a href="index.html" class="active">Chơi Game</a>
+                <a href="huongdan.html">Hướng dẫn &amp; Mô tả</a>
+            </nav>
+        </header>
+
+        <div class="game-layout">
+            <section class="game-box">
+                <div class="controls">
+                    <input type="text" id="playerNameInput" placeholder="Tên người chơi..." maxlength="25">
+                    <label for="timeInput">Thời gian (s):</label>
+                    <input type="number" id="timeInput" value="30" min="5" max="300">
+                    <button id="startBtn" type="button">Bắt đầu chơi</button>
+                    <button id="bgBtn" type="button">Đổi màu nền</button>
+                    <button id="playerBtn" type="button">Người chơi</button>
+                </div>
+
+                <div class="info-bar">
+                    <div>Level: <span id="levelDisplay">1 (Chậm)</span></div>
+                    <div>Điểm: <span id="score">0</span></div>
+                    <div>Thời gian: <span id="timer">30</span>s</div>
+                    <div id="playerInfo" class="player-info"></div>
+                </div>
+
+                <div id="arena">
+                    <div id="target" title="Click vào mục tiêu!"></div>
+                </div>
+
+                <p id="message"></p>
+            </section>
+
+            <aside class="leaderboard-box">
+                <h2>🏆 Top 5 Người Chơi Tốt Nhất</h2>
+                <ol id="leaderboardList" class="leaderboard-list"></ol>
+            </aside>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
